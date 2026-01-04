@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Portfolio Website</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/5b4a1635df.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div id="header">
+    <div class="container">
+      <nav>
+        <img src="images/logo.png" class="logo">
+        <ul id="sidemenu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#mywork">My Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fa fa-times close-icon" onclick="closeMenu()"></i>
+        </ul>
+        <i class="fa fa-bars menu-icon" onclick="openMenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Full Stack Developer</p>
+        <h1>Hi, I'm <span>Satyaki</span><br> Biswas From India</h1>
+      </div>
+    </div>
+  </div>
+  <!-- -----------about------------ -->
+  <div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="images/user.png">
+        </div>
+        <div class="about-col-2">
+          <h1 class="sub-title">About Me</h1>
+          <p>Hello! I'm Satyaki Biswas, a passionate Full Stack Developer from India. I specialize in creating dynamic
+            and responsive web applications that
+            provide seamless user experiences. With a strong foundation in both front-end and back-end technologies, I
+            enjoy bringing ideas to life through code.
+            When I'm not coding, I love exploring new technologies and contributing to open-source projects. Let's
+            connect and create something amazing together!</p>
+          <div class="tab-titles">
+            <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+            <p class="tab-links" onclick="openTab('experience')">Experience</p>
+            <p class="tab-links" onclick="openTab('education')">Education</p>
+          </div>
+          <div class="tab-contains active-tab" id="skills">
+            <ul>
+              <li><span>Frontend Developer</span><br>Frontend Design and Development</li>
+              <li><span>Backend Developer</span><br>Server, Database and API Development</li>
+              <li><span>Problem Solver</span><br>Debugging and Optimization</li>
+              <li><span>Team Player</span><br>Collaborative Development</li>
+            </ul>
+          </div>
+          <div class="tab-contains" id="experience">
+            <ul>
+              <li><span>looking For</span><br>Web Development Intern(2021 - Present)</li>
+              <li><span>Young India Talks</span><br>Video Editor(2024 - 2025)</li>
+            </ul>
+          </div>
+          <div class="tab-contains" id="education">
+            <ul>
+              <li><span>Bachelor of Technology in Computer Science & Business systems</span><br>Techno Main SaltLake
+                (2023 - Present)</li>
+              <li><span>Diploma</span><br>B.P.C Institute of Technology (2021 - 2023)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ----------------------------- services ------------------------------>
+
+    <div id="services">
+      <div class="container">
+        <h1 class="sub-title">My Services</h1>
+        <div class="services-list">
+          <div>
+            <i class="fa-solid fa-code"></i>
+            <h2>Frontend Design</h2>
+            <p>Designing and developing responsive websites with modern UI/UX principles.</p>
+            <a href="#">Learn More</a>
+          </div>
+
+          <div>
+            <i class="fa-solid fa-database"></i>
+            <h2>Backend Development</h2>
+            <p>Building robust web applications using the latest technologies and frameworks.</p>
+            <a href="#">Learn More</a>
+
+          </div>
+          <div>
+            <i class="fa-solid fa-mobile-screen-button"></i>
+            <h2>SEO Optimization</h2>
+            <p>Improving website visibility and ranking on search engines through effective SEO strategies.</p>
+            <a href="#">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- --------------------------------portfolio----------------------------- -->
+    <div id="mywork">
+      <div class="container">
+        <h1 class="sub-title">My Work</h1>
+        <div class="work-list">
+          <div class="work">
+            <img src="images/work-1.png">
+            <div class="layer">
+              <h3>Social Media App</h3>
+              <p>Developed a social media application with real-time messaging and user profiles.</p>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-2.png">
+            <div class="layer">
+              <h3>Music App</h3>
+              <p>Developed a music application with real-time messaging and user profiles.</p>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <div class="work">
+            <img src="images/work-3.png">
+            <div class="layer">
+              <h3>E-Commerce App</h3>
+              <p>Developed an e-commerce application with product listings, shopping cart, and payment integration.</p>
+              <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+        </div>
+        <a href="#" class="btn">See More</a>
+      </div>
+    </div>
+
+    <!-- ------------------------------- contact ------------------------------ -->
+
+    <div id="contact">
+      <div class="container">
+        <div class="row">
+          <div class="contact-left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p> <i class="fas fa-paper-plane"></i>biswassatyaki4@gmail.com</p>
+            <p><i class="fas fa-phone-square-alt"></i> +91 9083004701</p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/share/1Ffu3yn8Mi/?mibextid=wwXIfr"><i
+                  class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://x.com/Satyaki79834208"><i class="fa-brands fa-twitter"></i></a>
+              <a href="https://www.linkedin.com/in/satyaki-biswas-0b4558234/"><i
+                  class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/Satyaki011"><i class="fa-brands fa-github"></i></a>
+            </div>
+            <a href="images/Satyaki_Resume.pdf" download class="btn btn2"> Download CV</a>
+          </div>
+          <div class="contact-right">
+            <form id="contact-form" action="https://formspree.io/f/mlgezrno" method="POST">
+
+              <input type="text" name="name" placeholder="Your Name" required class="input-field">
+
+              <input type="email" name="email" placeholder="Your Email" required class="input-field">
+
+              <textarea name="message" placeholder="Your Message" required class="input-field"></textarea>
+
+              <button type="submit" class="btn btn2">Send Message</button>
+
+            </form>
+
+            <div id="status-message" class="status-popup"></div>
+          </div>
+        </div>
+      </div>
+      <div class="copyright">
+        <p> Made with <i class="fas fa-heart"></i> by Satyaki Biswas. © 2025 All rights reserved.</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+    <script>
+      var tablinks = document.getElementsByClassName("tab-links");
+      var tabcontains = document.getElementsByClassName("tab-contains");
+      function openTab(tabname) {
+        for (tablink of tablinks) {
+          tablink.classList.remove("active-link");
+        }
+        for (tabcontain of tabcontains) {
+          tabcontain.classList.remove("active-tab");
+        }
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabname).classList.add("active-tab");
+      }
+
+    </script>
+    <script>
+      var sidemenu = document.getElementById("sidemenu");
+      function openMenu() {
+        sidemenu.style.right = "0";
+      }
+      function closeMenu() {
+        sidemenu.style.right = "-200px";
+      }
+    </script>
+</body>
+
+</html>
